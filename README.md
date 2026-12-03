@@ -6,7 +6,7 @@
 
 **KJCARD 是一个支持虚拟货币充值、免传统 KYC 注册、Visa / Mastercard 双卡选择及一次性虚拟卡的服务平台，为 AI 订阅和海外数字消费提供更多支付选择。**
 
-🚀 **[立即注册 KJCARD 虚拟信用卡](https://kjcard.com/new-account?referral_code=0106667463680120565343)**
+🚀 **[立即注册 KJCARD 虚拟信用卡](https://kjcard.com/new-account?referral_code=0667864334455544455)**
 
 ---
 
@@ -67,7 +67,7 @@ KJCARD 主打简化注册及身份认证流程，减少繁琐的资料提交步�
 
 ## 四、如何使用 KJCARD 进行 AI 订阅支付？
 
-1. 访问 [KJCARD 注册页面](https://kjcard.com/new-account?referral_code=0106667463680120565343)，创建账户。
+1. 访问 [KJCARD 注册页面](https://kjcard.com/new-account?referral_code=0667864334455544455)，创建账户。
 2. 按照平台要求使用支持的虚拟货币充值。
 3. 选择适合消费需求的 Visa 或 Mastercard 虚拟卡。
 4. 进入 AI 工具官方订阅页面，确认卡片兼容性。
@@ -96,6 +96,6 @@ KJCARD 的虚拟卡还可作为以下海外消费场景的备选支付方式：
 
 **免传统 KYC 注册 · 虚拟货币充值 · Visa / Mastercard · 一次性虚拟卡 · 在线开卡**
 
-🔥 **[立即注册 KJCARD，开启 AI 订阅与海外数字支付体验](https://kjcard.com/new-account?referral_code=0106667463680120565343)**
+🔥 **[立即注册 KJCARD，开启 AI 订阅与海外数字支付体验](https://kjcard.com/new-account?referral_code=0667864334455544455)**
 
 *本文包含推广邀请链接。具体开卡费用、认证要求、充值规则及商户支持情况以平台实际政策为准。*
