@@ -92,6 +92,9 @@ KJCARD 的虚拟卡还可作为以下海外消费场景的备选支付方式：
 
 ## KJCARD —— AI 时代的海外虚拟卡支付新选择
 
+<img width="1221" height="1288" alt="a07c43d1-1fc0-401b-b457-0f4ff42621ad" src="https://github.com/user-attachments/assets/fcd257fd-192e-4ac2-8206-c7abab35ffa1" />
+
+
 从 ChatGPT、Claude 到 Gemini、Grok，从 AI 编程开发到跨境电商和数字营销，KJCARD 为海外数字消费提供更加灵活的支付选择。
 
 **免传统 KYC 注册 · 虚拟货币充值 · Visa / Mastercard · 一次性虚拟卡 · 在线开卡**
